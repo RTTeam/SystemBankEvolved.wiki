@@ -1,3 +1,3 @@
 Skład zespołu:
-* **Piotr Rogowski** - backend
-* **Jakub Tyburski** - frontend, wiki
+* **Piotr Rogowski** - frontend
+* **Jakub Tyburski** - backend, wiki
