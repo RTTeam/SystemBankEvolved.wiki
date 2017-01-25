@@ -102,29 +102,29 @@
 
                <li><b><i><u>Mechanizm logowania:</u></i></b>
                   <ul>
-                     <li>Piotr Rogowski - backend</li>
-                     <li>Jakub Tyburski - frontend</li>
+                     <li>Piotr Rogowski - frontend</li>
+                     <li>Jakub Tyburski - backend</li>
                   </ul>
                </li>
 
                <li><b><i><u>Implementacja zabezpieczeń użytkownika:</u></i></b>
                   <ul>
-                     <li>Piotr Rogowski - backend</li>
-                     <li>Jakub Tyburski - frontend</li>
+                     <li>Piotr Rogowski - frontend</li>
+                     <li>Jakub Tyburski - backend</li>
                   </ul>
                </li>
 
                <li><b><i><u>Wykonywanie przelewów między użytkownikami:</u></i></b>
                   <ul>
-                     <li>Piotr Rogowski - backend</li>
-                     <li>Jakub Tyburski - frontend</li>
+                     <li>Piotr Rogowski - frontend</li>
+                     <li>Jakub Tyburski - backend</li>
                   </ul>
                </li>
 
                <li><b><i><u>Pozostałe podstawowe funkcjonalności (historia wykonywanych operacji, potwierdzenia transakcji itp.):</u></i></b>
                   <ul>
-                     <li>Piotr Rogowski - backend</li>
-                     <li>Jakub Tyburski - frontend</li>
+                     <li>Piotr Rogowski - frontend</li>
+                     <li>Jakub Tyburski - backend</li>
                   </ul>
                </li>
 
