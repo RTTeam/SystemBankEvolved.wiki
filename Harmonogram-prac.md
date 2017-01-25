@@ -121,13 +121,6 @@
                   </ul>
                </li>
 
-               <li><b><i><u>Pozostałe podstawowe funkcjonalności (historia wykonywanych operacji, potwierdzenia transakcji itp.):</u></i></b>
-                  <ul>
-                     <li>Piotr Rogowski - frontend</li>
-                     <li>Jakub Tyburski - backend</li>
-                  </ul>
-               </li>
-
                <li><b><i><u>Prezentacja dotychczasowych rezultatów:</u></i></b>
                   <ul>
                      <li>Jakub Tyburski</li>
@@ -141,6 +134,13 @@
          <td align="center"><b><i>30.01.2017r.</i></b><br><i>(IV spotkanie projektowe)</i></td>
          <td>
             <ul>
+
+ <li><b><i><u>Pozostałe podstawowe funkcjonalności (historia wykonywanych operacji, potwierdzenia transakcji itp.):</u></i></b>
+                  <ul>
+                     <li>Piotr Rogowski - frontend</li>
+                     <li>Jakub Tyburski - backend</li>
+                  </ul>
+               </li>
                <li><b><i><u>Wdrożenie poprawek funkcjonalnych do aplikacji i ewentualnych brakujących rzeczy:</u></i></b>
                   <ul>
                      <li>Piotr Rogowski</li>
