@@ -1,4 +1,4 @@
-<b><u>Zabezpieczenia jakie będą zastosowane:</u></b>
+<b><u>Zabezpieczenia jakie będą zastosowane (prawdopodobnie):</u></b>
 * Maskowanie haseł
 * Autoryzacja dwuetapowa
 * Obrazki
