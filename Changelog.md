@@ -10,7 +10,7 @@
 
 ### 0.03
 * Dodano zmianę danych użytkownika
-* Dodano okienka "O programie" i "Pomoc Techniczna"
+* Dodano okienka "O programie" i "Pomoc Techniczna" (z blokowaniem okna logowania)
 * Poprawiono zamykanie aplikacji (aby i proces był zamykany, a nie tylko okno)
 * Dodano obsługę restartu aplikacji
 * Nieznacznie poprawiono wygląd okienek
