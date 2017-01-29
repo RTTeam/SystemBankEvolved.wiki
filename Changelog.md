@@ -7,3 +7,11 @@
 * Dodano łączność do bazy z użytkownikami
 * Dodano autoryzację użytkownika
 * Dodane wprowadzanie użytkowników do bazy (Developer Mode)
+
+### 0.03
+* Dodano zmianę danych użytkownika
+* Dodano okienka "O programie" i "Pomoc Techniczna"
+* Poprawiono zamykanie aplikacji (aby i proces był zamykany, a nie tylko okno)
+* Dodano obsługę restartu aplikacji
+* Nieznacznie poprawiono wygląd okienek
+* Usunięto komentarze debuggerskie w konsoli
