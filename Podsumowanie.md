@@ -1,14 +1,14 @@
-### Co udało się zrobić z zamierzonych rzeczy: 
+### <b><u>Co udało się zrobić z zamierzonych rzeczy:</u></b>###
 Afff
 
 
-### Co udało się zrobić z niezamierzonych rzeczy: ###
+### <b><u>Co udało się zrobić z niezamierzonych rzeczy:</u></b>###
 B
 
 
-### Czego nie udało się zrobić: ###
+### <b><u>Czego nie udało się zrobić:</u></b>###
 C
 
 
-### Z czym były problemy: ###
+### <b><u>Z czym były problemy:</u></b>###
 D
