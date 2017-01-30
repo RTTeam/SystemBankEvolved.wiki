@@ -1,6 +1,6 @@
-### Co udało się zrobić z zamierzonych rzeczy: ###
+### Co udało się zrobić z zamierzonych rzeczy: 
 Afff
--
+
 
 ### Co udało się zrobić z niezamierzonych rzeczy: ###
 B
