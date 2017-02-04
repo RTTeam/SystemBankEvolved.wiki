@@ -15,3 +15,7 @@
 * Dodano obsługę restartu aplikacji
 * Nieznacznie poprawiono wygląd okienek
 * Usunięto komentarze debuggerskie w konsoli
+
+### 0.04
+* Dodano transakcje między użytkownikami
+* Dodano historię transakcji
