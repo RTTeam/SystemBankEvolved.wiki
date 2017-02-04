@@ -19,3 +19,4 @@
 ### 0.04
 * Dodano transakcje między użytkownikami
 * Dodano historię transakcji
+* Zmieniono nieco wygląd okien
