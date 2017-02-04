@@ -1,13 +1,20 @@
 ### <b><u><i>Co udało się zrobić z zamierzonych rzeczy:</i></u></b>###
-Afff
+Udało nam się wykonać:
+* Stworzenie bazy danych zawierających dane użytkowników i przechowujące je w bezpieczny sposób
+* Logowanie/wylogowywanie użytkowników
+* Wykonywanie transakcji między użytkownikami
+* Podgląd historii wykonanych transakcji
+* Zmianę danych osobowych użytkownika
+* Informacje o programie i wsparciu technicznym
+* Poprawki związane z prawidłowym zamykaniem i resetowaniem aplikacji
 
 
 ### <b><u><i>Co udało się zrobić z niezamierzonych rzeczy:</i></u></b>###
-B
+Z niezamierzonych rzeczy udało nam się użyć Hibernate-a do obsługi baz danych.
 
 
 ### <b><u><i>Czego nie udało się zrobić:</i></u></b>###
-C
+Nie udało nam się wprowadzić wszystkich zabezpieczeń jakie miały wystąpić przy logowaniu użytkownika, a także nie wprowadziliśmy obsługi kredytów.
 
 
 ### <b><u><i>Z czym były problemy:</i></u></b>###
