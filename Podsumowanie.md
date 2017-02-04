@@ -6,7 +6,7 @@ Udało nam się wykonać następujące rzeczy:
 * Podgląd historii wykonanych transakcji
 * Zmianę danych osobowych użytkownika
 * Informacje o programie i wsparciu technicznym
-* Poprawki związane z prawidłowym zamykaniem i resetowaniem aplikacji <b>
+* Poprawki związane z prawidłowym zamykaniem i resetowaniem aplikacji
 
 
 ### <b><u><i>Co udało się zrobić z niezamierzonych rzeczy:</i></u></b>###
