@@ -1,12 +1,12 @@
 ### <b><u><i>Co udało się zrobić z zamierzonych rzeczy:</i></u></b>###
-Udało nam się wykonać:
+Udało nam się wykonać następujące rzeczy:
 * Stworzenie bazy danych zawierających dane użytkowników i przechowujące je w bezpieczny sposób
 * Logowanie/wylogowywanie użytkowników
 * Wykonywanie transakcji między użytkownikami
 * Podgląd historii wykonanych transakcji
 * Zmianę danych osobowych użytkownika
 * Informacje o programie i wsparciu technicznym
-* Poprawki związane z prawidłowym zamykaniem i resetowaniem aplikacji
+* Poprawki związane z prawidłowym zamykaniem i resetowaniem aplikacji <b>
 
 
 ### <b><u><i>Co udało się zrobić z niezamierzonych rzeczy:</i></u></b>###
