@@ -11,4 +11,4 @@ C
 
 
 ### <b><u><i>Z czym były problemy:</i></u></b>###
-D
+Generalnie problemy były wyłącznie z samą bazą tj. na początku z jej łącznością, a potem zaś z obsługą zapytań do niej, aby zrealizować podstawową funkcjonalność aplikacji (sytuacja nieco się zmieniła po odbyciu laboratorium związanego z bazami danych i Hibernatem).
