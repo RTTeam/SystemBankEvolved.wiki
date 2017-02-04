@@ -10,7 +10,7 @@ Udało nam się wykonać następujące rzeczy:
 
 
 ### <b><u><i>Co udało się zrobić z niezamierzonych rzeczy:</i></u></b>###
-Z niezamierzonych rzeczy udało nam się użyć Hibernate-a do obsługi baz danych.
+Z niezamierzonych rzeczy udało nam się użyć Hibernate-a, Postgresql i pgAdmina do obsługi baz danych (wcześniej mieliśmy zamiar całość zrealizować w oparciu o SQLite).
 
 
 ### <b><u><i>Czego nie udało się zrobić:</i></u></b>###
